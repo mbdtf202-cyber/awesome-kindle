@@ -580,6 +580,7 @@ After a successful jailbreak, the system auto-installs update-blocking and a pac
 | **KShips** | Battleship port. | [LOT-PL/KShips](https://github.com/LOT-PL/KShips) |
 | **KindleCraft** | Run a Minecraft server on the Kindle (hard-float). | [gingrspacecadet/bareiron](https://github.com/gingrspacecadet/bareiron) |
 | **KindleKraft** | Minecraft server launcher (soft-float). | [penguins184/KindleKraft](https://github.com/penguins184/KindleKraft) |
+| **KindleHub** | 130+ e-ink games in the stock Kindle browser; no jailbreak. Free, optional paid plans. | [kindlehub.pro](https://kindlehub.pro) |
 
 ### 🎵 Audio
 
