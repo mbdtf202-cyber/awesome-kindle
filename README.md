@@ -580,6 +580,7 @@ flowchart TD
 | **KShips** | 海战棋（Battleship）移植。 | [LOT-PL/KShips](https://github.com/LOT-PL/KShips) |
 | **KindleCraft** | 在 Kindle 上跑 Minecraft 服务器（硬浮点）。 | [gingrspacecadet/bareiron](https://github.com/gingrspacecadet/bareiron) |
 | **KindleKraft** | Minecraft 服务器启动器（软浮点）。 | [penguins184/KindleKraft](https://github.com/penguins184/KindleKraft) |
+| **KindleHub** | 在 Kindle 自带浏览器中运行的 130+ 款墨水屏游戏，无需越狱；免费，另有可选付费方案。 | [kindlehub.pro](https://kindlehub.pro) |
 
 ### 🎵 音频
 
